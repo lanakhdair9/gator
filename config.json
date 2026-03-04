@@ -1,0 +1,5 @@
+{
+  "databaseUrl": "postgres://postgres:mypassword@localhost:5432/gator",
+  "currentUserName": ""
+}
+
